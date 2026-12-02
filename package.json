@@ -1,0 +1,24 @@
+{
+  "name": "general-store",
+  "version": "0.1.0",
+  "description": "General Store inventory management and bookkeeping",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "bin": {
+    "general-store": "dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "start": "node dist/src/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
